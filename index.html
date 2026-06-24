@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore The World</title>
+  <link rel="icon" type="image/x-icon" href="icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+ <div id="loaderScreen">
+  <div class="loader-container">
+    
+    <div class="brand-logo">
+      <div class="icon-box">🛫</div>
+      <h1>Travel<span>Now</span></h1>
+      <p class="subtitle">EXPLORE THE WORLD</p>
+    </div>
+
+    <div class="progress-wrapper">
+      <div class="airplane-track">
+        <span id="loaderAirplane">✈️</span>
+      </div>
+      <div class="progress-bar-bg">
+        <div id="progressBarFill"></div>
+      </div>
+    </div>
+
+    <div class="status-row">
+      <span id="statusText">LOADING...</span>
+      <span id="percentageText">0%</span>
+    </div>
+
+    <div class="action-wrapper">
+      <p class="ready-text">READY FOR TAKEOFF</p>
+      <button id="enterSiteBtn">ENTER SITE →</button>
+    </div>
+
+  </div>
+</div>
+  <!-- ══════════════════════════════
+       NAVBAR
+  ══════════════════════════════ -->
+  <header class="navbar" id="navbar">
+    
+    <div class="navbar__inner">
+      <a href="#home" class="navbar__logo">
+        <span class="navbar__logo-icon">✈</span>
+        TravelNow
+      </a>
+      <button class="navbar__burger" id="burgerBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span class="navbar__burger-bar"></span>
+        <span class="navbar__burger-bar"></span>
+        <span class="navbar__burger-bar"></span>
+      </button>
+      <nav class="navbar__nav" id="mainNav">
+        <a href="#home"         class="navbar__link">Home</a>
+        <a href="#destinations" class="navbar__link">Destinations</a>
+        <a href="#booking"      class="navbar__link">Contact</a>
+      </nav>
+    </div>
+  </header>
+ 
+  <!-- ══════════════════════════════
+       HERO SECTION
+  ══════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Your next chapter starts here</p>
+      <h1 class="hero__title">Explore The World <span class="hero__plane">✈️</span></h1>
+      <p class="hero__subtitle">Discover the best destinations around the globe.</p>
+      <a href="#destinations" class="hero__cta">
+        <span class="hero__cta-text">Explore Now</span>
+        <span class="hero__cta-arrow">→</span>
+      </a>
+    </div>
+    <div class="hero__scroll-hint">
+      <span class="hero__scroll-dot"></span>
+    </div>
+  </section>
+ 
+  <!-- ══════════════════════════════
+       DESTINATIONS SECTION
+  ══════════════════════════════ -->
+  <section class="destinations" id="destinations">
+    <div class="destinations__inner">
+      <div class="destinations__header">
+        <p class="destinations__label">Handpicked for you</p>
+        <h2 class="destinations__title">Popular Destinations</h2>
+        <p class="destinations__desc">Three iconic cities, each a world of its own — choose your escape.</p>
+      </div>
+ 
+      <div class="destinations__grid">
+ 
+        <!-- Card — Paris -->
+        <article class="card" id="card-paris">
+          <div class="card__image-wrap">
+            <div class="card__image card__image--paris"></div>
+            <span class="card__badge">🇫🇷 France</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__city">Paris</h3>
+            <p class="card__desc">Wander cobblestone boulevards, linger over café crème, and let the Eiffel Tower steal your breath at dusk.</p>
+            <a href="#booking" class="card__link" data-dest="Paris">
+              Explore Paris
+              <span class="card__link-arrow">↗</span>
+            </a>
+          </div>
+        </article>
+ 
+        <!-- Card — Dubai -->
+        <article class="card card--featured" id="card-dubai">
+          <div class="card__image-wrap">
+            <div class="card__image card__image--dubai"></div>
+            <span class="card__badge">🇦🇪 UAE</span>
+            <span class="card__featured-tag">Most Popular</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__city">Dubai</h3>
+            <p class="card__desc">Sky-scraping towers, golden desert dunes, and a skyline that never stops daring to dream bigger.</p>
+            <a href="#booking" class="card__link" data-dest="Dubai">
+              Explore Dubai
+              <span class="card__link-arrow">↗</span>
+            </a>
+          </div>
+        </article>
+        <!-- card cairo -->
+        <article class="card card--featured" id="card-dubai">
+          <div class="card__image-wrap">
+            <div class="card__image card__image--cairo"></div>
+            <span class="card__badge">🇪🇬 Egypt</span>
+            <span class="card__featured-tag">Most Popular</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__city">Cairo</h3>
+            <p class="card__desc">Discover the land of pharaohs, breathtaking landscapes, and unforgettable adventures..</p>
+            <a href="#booking" class="card__link" data-dest="Cairo">
+             Explore Egypt
+              <span class="card__link-arrow">↗</span>
+            </a>
+          </div>
+        </article>
+            <!-- card America -->
+        <article class="card card--featured" id="card-dubai">
+          <div class="card__image-wrap">
+            <div class="card__image card__image--new"></div>
+            <span class="card__badge">🇺🇸 USA</span>
+            <!-- <span class="card__featured-tag">Most Popular</span> -->
+          </div>
+          <div class="card__body">
+            <h3 class="card__city">New York</h3>
+            <p class="card__desc">Discover world-famous landmarks, stunning landscapes, and unforgettable experiences across the United States.</p>
+            <a href="#booking" class="card__link" data-dest="New York">
+              Explore New York
+              <span class="card__link-arrow">↗</span>
+            </a>
+          </div>
+        </article>
+        <!-- card 🇸🇦 Saudi Arabia -->
+        <article class="card card--featured" id="card-dubai">
+          <div class="card__image-wrap">
+            <div class="card__image card__image--Mecca"></div>
+            <span class="card__badge">🇸🇦 Saudi Arabia</span>
+            <span class="card__featured-tag">Most Popular</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__city">Mecca</h3>
+            <p class="card__desc">From the golden dunes of the Arabian Desert to the vibrant streets of Riyadh and Jeddah, Saudi Arabia awaits your next adventure.</p>
+            <a href="#booking" class="card__link" data-dest="Mecca">
+              Explore Mecca
+              <span class="card__link-arrow">↗</span>
+            </a>
+          </div>
+        </article>
+ 
+        <!-- Card — Rome -->
+        <article class="card" id="card-rome">
+          <div class="card__image-wrap">
+            <div class="card__image card__image--rome"></div>
+            <span class="card__badge">🇮🇹 Italy</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__city">Rome</h3>
+            <p class="card__desc">Ancient ruins whisper millennia of stories while the piazzas pulse with espresso and eternal charm.</p>
+            <a href="#booking" class="card__link" data-dest="Rome">
+              Explore Rome
+              <span class="card__link-arrow">↗</span>
+            </a>
+          </div>
+        </article>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ══════════════════════════════
+       BOOKING / CONTACT SECTION
+  ══════════════════════════════ -->
+  <section class="booking" id="booking">
+    <div class="booking__inner">
+ 
+      <div class="booking__left">
+        <p class="booking__eyebrow">Ready to depart?</p>
+        <h2 class="booking__title">Reserve Your<br /><em>Journey</em></h2>
+        <p class="booking__copy">Fill in your details and our travel curators will craft a bespoke itinerary tailored to your pace, taste, and budget.</p>
+        <ul class="booking__perks">
+          <li class="booking__perk">
+            <span class="booking__perk-icon">🛡</span>
+            <span>Fully flexible cancellation</span>
+          </li>
+          <li class="booking__perk">
+            <span class="booking__perk-icon">💎</span>
+            <span>Curated luxury experiences</span>
+          </li>
+          <li class="booking__perk">
+            <span class="booking__perk-icon">📞</span>
+            <span>24 / 7 concierge support</span>
+          </li>
+        </ul>
+      </div>
+ 
+      <div class="booking__right">
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="booking-form__dest-preview" id="destPreview">
+            <span class="booking-form__dest-label">Destination</span>
+            <span class="booking-form__dest-value" id="destValue">Select from cards above</span>
+          </div>
+ 
+          <div class="booking-form__group">
+            <label class="booking-form__label" for="fullName">Full Name</label>
+            <input
+              class="booking-form__input"
+              type="text"
+              id="fullName"
+              name="fullName"
+              placeholder="e.g. Sarah Al-Rashidi"
+              autocomplete="name"
+              required
+            />
+            <span class="booking-form__error" id="nameError"></span>
+          </div>
+ 
+          <div class="booking-form__group">
+            <label class="booking-form__label" for="email">Email Address</label>
+            <input
+              class="booking-form__input"
+              type="email"
+              id="email"
+              name="email"
+              placeholder="hello@example.com"
+              autocomplete="email"
+              required
+            />
+            <span class="booking-form__error" id="emailError"></span>
+          </div>
+ 
+          <div class="booking-form__group">
+            <label class="booking-form__label" for="phone">Phone Number</label>
+            <input
+              class="booking-form__input"
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+20 10 0000 0000"
+              autocomplete="tel"
+              required
+            />
+            <span class="booking-form__error" id="phoneError"></span>
+          </div>
+ 
+          <button class="booking-form__submit" type="submit" id="submitBtn">
+            <span class="booking-form__submit-text">Transmit Payload</span>
+            <span class="booking-form__submit-glyph">⟶</span>
+          </button>
+ 
+          <div class="booking-form__success" id="formSuccess" aria-live="polite">
+            <span class="booking-form__success-icon">✓</span>
+            <p>Your itinerary request has been transmitted. Expect contact within 24 hours.</p>
+          </div>
+        </form>
+      </div>
+ 
+    </div>
+  </section>
+ 
+  <!-- ══════════════════════════════
+       FOOTER
+  ══════════════════════════════ -->
+  <footer class="footer">
+    <p class="footer__copy">© 2026 Travel Website</p>
+  </footer>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
+ 
